@@ -1,0 +1,16 @@
+services:
+  subforge:
+    build: .
+    image: subforge:latest
+    ports:
+      - "7861:7861"
+    volumes:
+      - subforge-models:/models   # Whisper + ai4bharat models (downloaded on first use)
+      - subforge-data:/data       # jobs, custom presets, logs, preview caches
+    environment:
+      WHISPER_MODEL: turbo        # default model in the UI
+    restart: unless-stopped
+
+volumes:
+  subforge-models:
+  subforge-data:

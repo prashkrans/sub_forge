@@ -1,0 +1,382 @@
+{
+    "fonts": [
+        {
+            "label": "Bangers",
+            "file": "english_fonts/Bangers/Bangers-Regular.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Komika Axis",
+            "file": "english_fonts/komika-axis/KOMIKAX_.ttf",
+            "license": "Freeware, not redistributable (local only)",
+            "bundled": false
+        },
+        {
+            "label": "Luckiest Guy",
+            "file": "english_fonts/Luckiest_Guy/LuckiestGuy-Regular.ttf",
+            "license": "Apache-2.0",
+            "bundled": true
+        },
+        {
+            "label": "Lilita One",
+            "file": "english_fonts/Lilita_One/LilitaOne-Regular.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Bungee",
+            "file": "english_fonts/Bungee-Font-Family/Bungee-Regular.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Bungee Shade",
+            "file": "english_fonts/Bungee-Font-Family/Bungee-Shade-Regular.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Bungee Inline",
+            "file": "english_fonts/Bungee-Font-Family/Bungee-Inline-Regular.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Pricedown",
+            "file": "english_fonts/pricedown/pricedown black.otf",
+            "license": "Freeware, not redistributable (local only)",
+            "bundled": false
+        },
+        {
+            "label": "Roboto",
+            "file": "english_fonts/Roboto/Roboto-Bold.ttf",
+            "license": "Apache-2.0",
+            "bundled": true
+        },
+        {
+            "label": "Roboto Black",
+            "file": "english_fonts/Roboto/Roboto-Black.ttf",
+            "license": "Apache-2.0",
+            "bundled": true
+        },
+        {
+            "label": "Space Mono",
+            "file": "english_fonts/Space_Mono/SpaceMono-Bold.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Ostrich Sans",
+            "file": "english_fonts/ostrich-sans/ostrich-sans-master/OstrichSans-Black.otf",
+            "license": "Freeware, not redistributable (local only)",
+            "bundled": false
+        },
+        {
+            "label": "Merienda",
+            "file": "english_fonts/Merienda/Merienda-Black.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Shrikhand",
+            "file": "english_fonts/shrikhand/Shrikhand-Regular.otf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Heavy Heap",
+            "file": "english_fonts/heavy_heap/heavy heap rg.otf",
+            "license": "Freeware, not redistributable (local only)",
+            "bundled": false
+        },
+        {
+            "label": "Super Rugged",
+            "file": "english_fonts/super-rugged-font/SuperRugged-4nBy9.ttf",
+            "license": "Freeware, not redistributable (local only)",
+            "bundled": false
+        },
+        {
+            "label": "Monoton",
+            "file": "english_fonts/Monoton/Monoton-Regular.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Neuropol",
+            "file": "english_fonts/neuropol/neuropol.ttf",
+            "license": "Freeware, not redistributable (local only)",
+            "bundled": false
+        },
+        {
+            "label": "Dune Rise",
+            "file": "english_fonts/Dune-Rise/Dune_Rise.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "HACKED",
+            "file": "english_fonts/hacked/HACKED.ttf",
+            "license": "Freeware, not redistributable (local only)",
+            "bundled": false
+        },
+        {
+            "label": "Nexa Rust",
+            "file": "english_fonts/NexaRust/NexaRustSlabDemo-BlackShadow1.otf",
+            "license": "Freeware, not redistributable (local only)",
+            "bundled": false
+        },
+        {
+            "label": "Muska",
+            "file": "english_fonts/Muska/Muska-Highlighted.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Halfomania",
+            "file": "english_fonts/Halfomania/Halfmania/Halfomania-Regular.ttf",
+            "license": "Freeware, not redistributable (local only)",
+            "bundled": false
+        },
+        {
+            "label": "Motley Forces",
+            "file": "english_fonts/motley-forces-font/MotleyForcesRegular.ttf",
+            "license": "Freeware, not redistributable (local only)",
+            "bundled": false
+        },
+        {
+            "label": "Ghastly Panic",
+            "file": "english_fonts/ghastly-panic/Ghastly Panic.ttf",
+            "license": "Freeware (redistribution allowed with its ReadMe)",
+            "bundled": true
+        },
+        {
+            "label": "Black Rose",
+            "file": "english_fonts/Black-Rose/BLACK ROSE.ttf",
+            "license": "Freeware, not redistributable (local only)",
+            "bundled": false
+        },
+        {
+            "label": "Nautilus Pompilius",
+            "file": "english_fonts/nautilus-pompilius/Nautilus.otf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Abstract Groovy",
+            "file": "english_fonts/abstract-groovy-font/AbstractGroovy-K7Zdy.ttf",
+            "license": "Freeware, not redistributable (local only)",
+            "bundled": false
+        },
+        {
+            "label": "Alloy Ink",
+            "file": "english_fonts/alloy_ink/aAlloyInk.ttf",
+            "license": "Freeware, not redistributable (local only)",
+            "bundled": false
+        },
+        {
+            "label": "Blenda Script",
+            "file": "english_fonts/blenda_script/Blenda Script.otf",
+            "license": "Freeware, not redistributable (local only)",
+            "bundled": false
+        },
+        {
+            "label": "Brusher",
+            "file": "english_fonts/Brusher-Font/Brusher Free Font/Brusher-Regular.ttf",
+            "license": "Freeware, not redistributable (local only)",
+            "bundled": false
+        },
+        {
+            "label": "Indie Flower",
+            "file": "english_fonts/Indie_Flower/IndieFlower-Regular.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Learning Curve",
+            "file": "english_fonts/learning_curve_4.0/OpenType TrueType/Learning Curve/learning_curve_bold_ot_tt.ttf",
+            "license": "Freeware, not redistributable (local only)",
+            "bundled": false
+        },
+        {
+            "label": "Quentin",
+            "file": "english_fonts/quentin/Quentin.otf",
+            "license": "Freeware, not redistributable (local only)",
+            "bundled": false
+        },
+        {
+            "label": "Marola",
+            "file": "english_fonts/marola/MAROLA__.TTF",
+            "license": "Freeware, not redistributable (local only)",
+            "bundled": false
+        },
+        {
+            "label": "Mukta",
+            "file": "devanagari_fonts/Mukta/Mukta-ExtraBold.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Hind",
+            "file": "devanagari_fonts/Hind/Hind-Bold.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Poppins",
+            "file": "devanagari_fonts/Poppins/Poppins-Bold.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Noto Sans Devanagari",
+            "file": "devanagari_fonts/Noto Sans Devanagari/NotoSansDevanagari-Bold.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Kalam",
+            "file": "english_fonts/Kalam/Kalam-Bold.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Yatra One",
+            "file": "devanagari_fonts/Yatra One/YatraOne-Regular.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Rozha One",
+            "file": "devanagari_fonts/Rozha One/RozhaOne-Regular.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Khand",
+            "file": "devanagari_fonts/Khand/Khand-Bold.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Rajdhani",
+            "file": "devanagari_fonts/Rajdhani/Rajdhani-Bold.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Biryani",
+            "file": "devanagari_fonts/Biryani/Biryani-ExtraBold.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Martel",
+            "file": "devanagari_fonts/Martel/Martel-ExtraBold.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Laila",
+            "file": "devanagari_fonts/Laila/Laila-Bold.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Sarpanch",
+            "file": "devanagari_fonts/Sarpanch/Sarpanch-Bold.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Amita",
+            "file": "devanagari_fonts/Amita/Amita-Bold.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Tiro Devanagari Hindi",
+            "file": "devanagari_fonts/Tiro Devanagari Hindi/TiroDevanagariHindi-Regular.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Montserrat Black",
+            "file": "english_fonts/Montserrat/Montserrat-Black.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Montserrat ExtraBold",
+            "file": "english_fonts/Montserrat/Montserrat-ExtraBold.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Inter",
+            "file": "english_fonts/Inter/Inter-ExtraBold.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Bebas Neue",
+            "file": "english_fonts/Bebas Neue/BebasNeue-Regular.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Anton",
+            "file": "english_fonts/Anton/Anton-Regular.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Permanent Marker",
+            "file": "english_fonts/Permanent Marker/PermanentMarker-Regular.ttf",
+            "license": "Apache-2.0",
+            "bundled": true
+        },
+        {
+            "label": "Press Start 2P",
+            "file": "english_fonts/Press Start 2P/PressStart2P-Regular.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Pacifico",
+            "file": "english_fonts/Pacifico/Pacifico-Regular.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Teko",
+            "file": "devanagari_fonts/Teko/Teko-SemiBold.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Baloo 2",
+            "file": "devanagari_fonts/Baloo 2/Baloo2-ExtraBold.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Creepster",
+            "file": "english_fonts/Creepster/Creepster-Regular.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "Lobster",
+            "file": "english_fonts/Lobster/Lobster-Regular.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        },
+        {
+            "label": "VT323",
+            "file": "english_fonts/VT323/VT323-Regular.ttf",
+            "license": "OFL-1.1",
+            "bundled": true
+        }
+    ]
+}

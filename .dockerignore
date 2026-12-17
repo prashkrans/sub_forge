@@ -1,0 +1,39 @@
+# Keep the build context small and free of personal data
+.venv/
+**/__pycache__/
+**/*.pyc
+.DS_Store
+.git/
+sample_videos/
+tests/
+resources/jobs/
+resources/logs/
+resources/preset_previews/
+resources/fonts/.render_cache/
+resources/presets/
+resources/fonts/previews/
+*.tar.gz
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Fonts that are free to use but not licensed for redistribution: they stay on your machine only
+# (see resources/fonts/README.md)
+resources/fonts/english_fonts/abstract-groovy-font/
+resources/fonts/english_fonts/alloy_ink/
+resources/fonts/english_fonts/Black-Rose/
+resources/fonts/english_fonts/blenda_script/
+resources/fonts/english_fonts/Brusher-Font/
+resources/fonts/english_fonts/hacked/
+resources/fonts/english_fonts/Halfomania/
+resources/fonts/english_fonts/heavy_heap/
+resources/fonts/english_fonts/komika-axis/
+resources/fonts/english_fonts/learning_curve_4.0/
+resources/fonts/english_fonts/marola/
+resources/fonts/english_fonts/motley-forces-font/
+resources/fonts/english_fonts/neuropol/
+resources/fonts/english_fonts/NexaRust/
+resources/fonts/english_fonts/ostrich-sans/
+resources/fonts/english_fonts/pricedown/
+resources/fonts/english_fonts/quentin/
+resources/fonts/english_fonts/super-rugged-font/
